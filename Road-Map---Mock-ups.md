@@ -1,5 +1,7 @@
 ## Make a new cafe connection
 
+* Primarily about selecting and inputting new cafe connections
+
 <pre>
                                               _________
   Meeting Area: _zip, city, neighborhood__ v | Display |
@@ -13,6 +15,8 @@
 </pre>
 
 ## Find existing cafe connections
+
+* Primarily about filtering against existing cafe connctions
               
 <pre>
                                         _________
