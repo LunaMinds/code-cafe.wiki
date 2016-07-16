@@ -1,0 +1,1 @@
+[![Chat on Gitter](https://img.shields.io/gitter/room/LunaMinds/code-cafe.js.svg)](https://gitter.im/LunaMinds/code-cafe)
